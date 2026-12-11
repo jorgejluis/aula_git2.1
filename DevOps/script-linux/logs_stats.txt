@@ -1,0 +1,40 @@
+Arquivo: myapp-backend.log.unico
+Numero de linhas:20
+Numero de palavras:157
+--------------------------------------
+Arquivo: myapp-frontend.log.unico
+Numero de linhas:12
+Numero de palavras:103
+--------------------------------------
+Arquivo: myapp-backend.log.unico
+Numero de linhas:20
+Numero de palavras:157
+--------------------------------------
+Arquivo: myapp-frontend.log.unico
+Numero de linhas:12
+Numero de palavras:103
+--------------------------------------
+Arquivo: myapp-backend.log.unico
+Numero de linhas:20
+Numero de palavras:157
+--------------------------------------
+Arquivo: myapp-frontend.log.unico
+Numero de linhas:12
+Numero de palavras:103
+--------------------------------------
+Arquivo: logs_combinados_2025-10-12.log.unico
+Numero de linhas:32
+Numero de palavras:260
+--------------------------------------
+Arquivo: logs_combinados_2025-10-12.log.unico
+Numero de linhas:32
+Numero de palavras:260
+--------------------------------------
+Arquivo: myapp-backend.log.unico
+Numero de linhas:20
+Numero de palavras:157
+--------------------------------------
+Arquivo: myapp-frontend.log.unico
+Numero de linhas:12
+Numero de palavras:103
+--------------------------------------

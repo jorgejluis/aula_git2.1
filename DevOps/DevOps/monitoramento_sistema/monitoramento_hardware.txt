@@ -1,0 +1,15 @@
+Fri Oct 17 03:22:16 AM UTC 2025
+Total: 4.8Gi, Usada:  456Mi, Livre: 2.2Gi
+Data de consulta: Fri Oct 17 03:26:30 AM UTC 2025
+Total: 4.8Gi, Usada:  457Mi, Livre: 2.2Gi
+Data de consulta: Fri Oct 17 03:53:43 AM UTC 2025
+Uso de RAM. Total: 4.8Gi, Usada:  450Mi, Livre: 2.2Gi
+Uso da CPU: 48.6%
+Data de consulta: Fri Oct 17 04:07:46 AM UTC 2025
+Uso de RAM. Total: 4.8Gi, Usada:  467Mi, Livre: 2.2Gi
+Uso da CPU: 15.2%
+Operacoes de leitura e escrita:
+Device tps kB_read/s kB_wrtn/s
+sda 1.28 8.02 25.13
+sdb 0.00 0.03 0.00
+sdc 0.01 0.13 0.01

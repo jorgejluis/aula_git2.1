@@ -1,0 +1,8 @@
+Linguangem de programacao : python
+
+Arquitetura do projecto 
+-aplicacao web com flask
+-Banco de dados PostgreSQL
+-Docker
+-CI/CD com github actions
+

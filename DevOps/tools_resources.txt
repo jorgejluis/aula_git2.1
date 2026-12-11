@@ -1,0 +1,18 @@
+TOOLS KIT
+
+1- https://start.me/p/W1AXYo/toolkit
+2- https://bellingcat.gitbook.io/toolkit
+3- https://inteltechniques.com/tools/
+4- https://start.me/p/b5Aow7/asint_collection
+
+5- Talos intelligence: https://talosintelligence.com/reputation_center
+
+6- https://training.linuxfoundation.org/
+7- to run machines on web: https://bellard.org/jslinux/
+8 - to simulate it job: https://www.theforage.com/
+9-   https://www.spamhaus.org
+10- https://www.virustotal.com/gui/home/url
+11- https://any.run/features/
+12- https://app.any.run/#register
+13- https://portal.first.org/
+14- https://attack.mitre.org/

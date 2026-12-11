@@ -1,0 +1,12 @@
+Dec 8 05:08:00 useradd[953]: failed adding
+Dec 8 05:08:00 useradd[957]: failed adding
+Dec 8 03:13:49 sshd[2695]: pam_unix(sshd:auth): authentication
+Dec 8 04:06:41 sudo: pam_unix(sudo:auth): conversation
+Dec 9 06:22:00 useradd[893]: failed adding
+Dec 9 06:22:00 useradd[896]: failed adding
+Dec 9 06:44:20 useradd[884]: failed adding
+Dec 9 06:44:20 useradd[886]: failed adding
+Dec 10 05:34:06 useradd[935]: failed adding
+Dec 10 05:34:07 useradd[937]: failed adding
+Dec 12 05:31:08 useradd[866]: failed adding
+Dec 12 05:31:08 useradd[875]: failed adding

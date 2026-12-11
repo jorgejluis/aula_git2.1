@@ -1,0 +1,8 @@
+Arquivo: myapp-backend.log.unico
+Numero de linhas:20
+Numero de palavras:157
+--------------------------------------
+Arquivo: myapp-frontend.log.unico
+Numero de linhas:12
+Numero de palavras:103
+--------------------------------------

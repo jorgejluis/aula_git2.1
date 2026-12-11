@@ -1,0 +1,76 @@
+#Linux camands for sistem menagement:
+- to clear the terminal: clear
+- to show which directory you are: pwd
+-to change the directory: cd (/path for directory)
+	#importants Directories
+		/bin → armazenamento de arquivos binários essenciais do sistema.
+
+		/boot → armazenamento de arquivos necessários para a inicialização do sistema, incluindo o carregador de inicialização (boot loader) e o kernel do Linux.
+
+		/dev → armazenamento de arquivos de dispositivo (device files) que representam dispositivos de hardware, como discos rígidos, terminais e outros periféricos.
+
+		/etc → armazenamento de arquivos de configuração do sistema.
+
+		/home → armazenamento de diretórios pessoais dos usuários.
+
+		/lib → armazenamento de bibliotecas compartilhadas essenciais para binários localizados nos diretórios /bin e \sbin.
+
+		/media → ponto de montagem para mídias removíveis (drivers USB, por exemplo).
+
+		/mnt → ponto de montagem temporária para sistemas de arquivos. Usado para montar temporariamente outros sistemas de arquivos durante a administração do sistema.
+
+		/opt → armazenamento de aplicativos opcionais e pacotes de software adicionais que não fazem parte da instalação padrão do sistema.
+
+		/proc → sistema de arquivos virtual que armazena informações sobre os processos em execução e o estado do kernel.
+
+		/root → diretório pessoal do usuário root (superusuário).
+
+		/run → armazenamento de informações voláteis sobre o sistema desde a última inicialização, como PID files e sockets.
+
+		/sbin → armazenamento de binários essenciais para a administração do sistema, necessários para o boot e recuperação do sistema.
+
+		/srv → armazenamento de dados específicos de serviços fornecidos pelo sistema.
+
+		/sys → sistema de arquivos virtual que fornece informações e interfaces para o kernel do Linux.
+
+		/tmp → armazenamento de arquivos temporários criados por aplicativos e pelo sistema. Esses arquivos geralmente são excluídos ao reiniciar o sistema.
+
+		/usr → armazenamento de dados de usuário mais instalados pelo sistema, incluindo binários adicionais, bibliotecas e arquivos de cabeçalho.
+
+		/var → armazenamento de arquivos variáveis, como logs, filas de email e arquivos de spool.
+
+
+___________________________________________________________________________
+#COLECTING SYSTEM INFORMATION AFTER THREAT
+
+	nano report.txt  *creating report archieve
+	echo REPORT OF INVESTIGATORS > report.txt *to add head into document
+	echo ====Beginning Time==== >> report.txt
+	date >> report.txt *adding timestamp
+	echo ====System information===== >>report.txt
+	uname -a >>report.txt  *to print all system informations
+	echo ====Network Interfaces=== >>report.txt
+	ifconfig>>report.txt *printing a network interfaces informations
+	echo==== Network Statistic==== >>report.txt
+	netstat -ano >> report.txt *colecting and print all statistic informations
+	echo ====Processes==== >> report.txt
+	ps axu >>report.txt *print all processes running on the system
+	echo ==== Routing table ==== >> report.txt
+	route -n >> report.txt *printing the routing table with ip address instead of domain names
+	echo ==== last timestamp ====report.txt
+	date >> report.txt
+#to print it 
+	cat report.txt | less
+___________________________________________________________________________
+
+#ANALIZING OTHER LOGS ARCHITVE OF SYSTEM
+
+	#auth.log - there are all authorizations of system
+	cat /var/log/auth.log | less   OR  sudo journalctl | grep auth
+	#btmp.log - regist all fail  attemptt login
+	las -f /var/log/btmp
+	#wtmp.log -  there are all users conected on system 
+	last -f /var/log/wtmp
+
+_______________________________________________________________________
+	

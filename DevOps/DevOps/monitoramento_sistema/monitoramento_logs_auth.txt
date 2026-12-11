@@ -1,0 +1,6 @@
+Oct 12 06:01:52 useradd[847]: failed adding
+Oct 12 06:01:52 useradd[849]: failed adding
+Oct 13 06:02:15 useradd[823]: failed adding
+Oct 13 06:02:16 useradd[835]: failed adding
+Oct 15 04:42:21 useradd[844]: failed adding
+Oct 15 04:42:21 useradd[845]: failed adding

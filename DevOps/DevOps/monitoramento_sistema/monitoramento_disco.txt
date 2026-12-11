@@ -1,0 +1,70 @@
+/dev/sda2 esta com 90% de uso
+tmpfs esta com 1% de uso
+/dev/sda2 esta com 90% de uso
+tmpfs esta com 1% de uso
+/dev/sdc esta com 1% de uso
+tmpfs esta com 1% de uso
+Thu Oct 16 03:49:22 AM UTC 2025
+tmpfs esta com 1% de uso
+/dev/sda2 esta com 90% de uso
+tmpfs esta com 1% de uso
+/dev/sdc esta com 1% de uso
+tmpfs esta com 1% de uso
+Uso de disco no principal directorio
+5.6G	/home/cisco
+Data de consulta Thu Oct 16 03:52:39 AM UTC 2025
+tmpfs esta com 1% de uso
+/dev/sda2 esta com 90% de uso
+tmpfs esta com 1% de uso
+/dev/sdc esta com 1% de uso
+tmpfs esta com 1% de uso
+Uso de disco no principal directorio:
+5.6G	/home/cisco
+Data de consulta: Thu Oct 16 03:53:36 AM UTC 2025
+tmpfs esta com 1% de uso
+/dev/sda2 esta com 90% de uso
+tmpfs esta com 1% de uso
+/dev/sdc esta com 1% de uso
+tmpfs esta com 1% de uso
+Uso de disco no principal directorio:
+5.6G	/home/cisco
+Data de consulta: Fri Oct 17 03:20:24 AM UTC 2025
+tmpfs esta com 1% de uso
+/dev/sda2 esta com 90% de uso
+tmpfs esta com 1% de uso
+/dev/sdc esta com 1% de uso
+tmpfs esta com 1% de uso
+Uso de disco no principal directorio:
+5.6G	/home/cisco
+Data de consulta: Fri Oct 17 03:22:14 AM UTC 2025
+tmpfs esta com 1% de uso
+/dev/sda2 esta com 90% de uso
+tmpfs esta com 1% de uso
+/dev/sdc esta com 1% de uso
+tmpfs esta com 1% de uso
+Uso de disco no principal directorio:
+5.6G	/home/cisco
+Data de consulta: Fri Oct 17 03:26:29 AM UTC 2025
+tmpfs esta com 1% de uso
+/dev/sda2 esta com 90% de uso
+tmpfs esta com 1% de uso
+/dev/sdc esta com 1% de uso
+tmpfs esta com 1% de uso
+Uso de disco no principal directorio:
+5.6G	/home/cisco
+Data de consulta: Fri Oct 17 03:53:41 AM UTC 2025
+tmpfs esta com 1% de uso
+/dev/sda2 esta com 90% de uso
+tmpfs esta com 1% de uso
+/dev/sdc esta com 1% de uso
+tmpfs esta com 1% de uso
+Uso de disco no principal directorio:
+5.6G	/home/cisco
+Data de consulta: Fri Oct 17 04:07:46 AM UTC 2025
+tmpfs esta com 1% de uso
+/dev/sda2 esta com 90% de uso
+tmpfs esta com 1% de uso
+/dev/sdc esta com 1% de uso
+tmpfs esta com 1% de uso
+Uso de disco no principal directorio:
+5.6G	/home/cisco

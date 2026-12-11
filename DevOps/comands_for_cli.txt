@@ -1,0 +1,184 @@
+
+__________________________________________________________________
+#  HOW TO CONFIGURE SECURITY ON CLI:
+ #for console-
+	line console 0 
+	password (password)
+	login
+
+
+ #for previlege EXEC mode-
+	enable secret (password)
+	enable password (password)
+
+
+ #for terminal vty-
+	line vty 0 15
+	password (password)
+	login or login local(to authenticate against database
+
+ #To enable ssh and telnet and some line password
+	transport input ssh telnet
+ 
+#Enrypting passwords on the configuration file-
+	service password-encryption
+
+ #to specify the min-length of passoword
+	security password min-length (min length)
+
+ #to block brute-force attacks
+	login block-for (time unabled) attempts(number of attemps)  within(time of sequence attemps)
+
+ #to logout EXEC mood after X time of inactivity
+	exec-timeout (time of inactivity)  =this comand can be applied in all line 
+___________________________________________________________________________________
+____________________________________________________________________________
+ #To send a message banner 
+	-banner modt #write here what you want#
+
+ #to save from running to startup ou inverse
+	copy running-config startup-config / copy run start / wr 
+  	#To bring me back to the last configuration
+		copy startup-config running-config
+		
+ #to view directory
+	dir ?
+	dir (dirname):
+
+ # to reload 
+	reload
+ #To erase
+	erase startup-config
+	
+ #to see the mac table, and to clear
+	show mac address-table
+	clear mac address-table dynamic
+
+______________________________________________________________________________
+ #CONFIGURING AN INTERFACE 
+	
+ Router(config)# interface (type-and-number)  
+  Router(config-if)# description ( description-text)  
+  Router(config-if)# ip address  (ipv4-address subnet-mask)  
+  Router(config-if)# ipv6 address ( ipv6-address/prefix-length ) 
+  Router(config-if)# no shutdown
+ 	
+	#configuring Default gateway
+	ip default-gateway (default gateway/the main interface)
+
+	 # to put directed broadcast off 
+	 no ip directed-broadcasts
+  
+	 #0 configure LLA in ipv6
+	ipv6 address (ipv6-link-local-address) link-local
+ 
+#to enable or desable dns lookup
+	ip domain-lookup
+	end
+ 
+	no ip domain-lookup
+	end
+ 
+ #to enable ipv6 routing 
+	ipv6 unicast-routing
+
+ #to configure domain name 
+	ip domain name (domain name)
+
+ #to generate key to encrypt ssh
+	krypto key generate rsa general-keys modulus (bit)
+
+ #to create a local database entry
+	username (username) secret (password)
+ 
+#to desable http
+	no ip http server
+
+ #to desable telnet 
+	(only ssh must be specified in the line comand)
+ ____________________________________________________________________________
+ #importante usefull of comand SHOW
+	show running-config
+	show interfaces
+	show ip interface
+	show arp
+	show ip route 
+	show protocol
+	show version
+	
+	#to view configuration
+        show running-config
+        show startup-config
+
+	#to see arp conections 
+        show arp
+	 #to see vlan 1
+        show interface vlan 1
+ 	#to see the route table
+        show  ip route  
+  
+ 	# about arp 
+        show ip arp
+
+	#about flash 
+        show flash
+        copy startup-config flash
+
+	#to verify all opens ports
+         show ip ports all
+  	or    show control-plane host open-ports
+	
+	#to see the mac table, and to clear
+        show mac address-table
+        clear mac address-table dynamic
+	
+_____________________________________________________________________________
+ # TO SHOW LOGS MESSAGES ON CISCO OS (debug)
+	debug / undebug
+or      debug/undebug all 
+or 	debug ip packet 
+exemple: debug ip icmp
+to stop, use 'no' at beginnig of the comands 
+	 #to display debugs in the remote access 
+		terminal monitor
+_____________________________________________________________________________
+
+ #CONFIGURING DHCPs
+	ip  dhcp pool (name of  the lan)
+	network (network ip and mask)
+	default-router (default gateway)
+	dns-server 8.8.8.8 (defining google dns)
+_____________________________________________________________________________
+ #CONFIGURING ROUTIG
+	ip route (network ip) (mask) (ip address of receipt point)
+_____________________________________________________________________
+ #CONFIGURING DEFAULT GATEWAY ON SWITCHES
+
+	#FOR IPV4
+		ip default-gateway (interface ip)
+		#to activatee sdm model
+		show  sdm prefer
+		sdm prefer dual-ipv4-and--ipv6 ddefault
+		end
+		wr 
+		reload
+
+	#FOR IPV6
+		#to activate ipv6 routing
+		ipv6 unicast-routing
+		#defining route 
+		ipv6 route ::/128 (interface ipv6) 
+		ipv6 default-gateway (interface ipv6)
+		#to activate sdm
+		sdm prefer  dual-ipv4-and-ipv6  default
+		end
+		wr
+		reload
+______________________________________________________________________
+router ospf 1
+ router-id 3.3.3.3
+ log-adjacency-changes
+ network 172.18.0.0 0.0.0.255 area 0
+ network 172.19.0.0 0.0.0.255 area 0
+ network 192.168.0.8 0.0.0.3 area 0
+!

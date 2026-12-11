@@ -1,0 +1,108 @@
+  #scientif method of troubleshooting network problem
+	1- Identify the problem
+	2-Estabilish a theory of probable causes
+	3-Test the theory to determine cause
+	4-Establish a plan of action and implement the solution
+	5-Verify solution and implement preventive measures
+	6-document findings, actions, and outcomes
+________________________________________________________________________________________
+ #To enable and configure ssh
+ 	1- configure a uniqye device hostname
+	2- configure the ip domain name #ip domain name (name)#
+	3- Generate a key to encrypt ssh traffiq #crypto key generate rsa general-keys modulus (bit)#
+	4- verify or create a local database entry #surname#
+	5- authenticate against the local database #login local#
+	6- enable vty inbound SSH sessions #transport input ssh/telnet#
+___________________________________________________________________________
+ EXEMPLE
+
+Router# configure terminal
+Router(config)# hostname R1
+R1(config)# ip domain name span.com
+R1(config)# crypto key generate rsa general-keys modulus 1024
+The name for the keys will be: Rl.span.com % The key modulus size is 1024 bits
+% Generating 1024 bit RSA keys, keys will be non-exportable...[OK]
+Dec 13 16:19:12.079: %SSH-5-ENABLED: SSH 1.99 has been enabled
+R1(config)#
+R1(config)# username Bob secret cisco
+R1(config)# line vty 0 4
+R1(config-line)# login local
+R1(config-line)# transport input ssh
+R1(config-line)# exit
+R1(config)#
+
+__________________________________________________________________________________
+ #INTERMEDIARY DEVICES CONFIGURATION
+	
+#CONFIGURING THE BASIC SECURITY ON THE ROUTER:
+
+-Console into Router
+
+-Configure the hostname
+
+-Configure IP addressing on Router and enable the interface.
+
+-Encrypt all plaintext passwords.
+	R(config)# service password-encryption
+
+-Set the minimum password length to 10.
+	R(config)# security password min-length 10
+
+-Set a strong secret password of your choosing.
+
+-Disable DNS lookup.
+	R(config)# no ip domain-lookup
+
+-Set the domain name to CCNA.com 
+	R(config)# ip domain-name CCNA.com
+
+-Create a user of your choosing with a strong encrypted password.
+	R(config)# username any_user secret any_password
+
+-Generate 1024-bit RSA keys.
+	R(config)# crypto key generate rsa
+
+-Block anyone for X minutes who fails to log in after X attempts within a X-minute period.
+	R(config)# login block-for 180 attempts 4 within 120
+
+-Configure all VTY lines for SSH access and use the local user profiles for authentication.
+	R(config)# line vty 0 4
+	R(config-line)# transport input ssh
+	R(config-line)# login local
+
+-Set the EXEC mode timeout to 6 minutes on lines.
+	R(config-line)# exec-timeout 6
+
+
+________________________________________________________________________________
+#CONFIGURING BASIC SECURITY ON THE SWITCH
+
+-Configure the hostname as SW1.
+
+-Configure IP addressing on Switch VLAN1 and enable the interface.
+
+-Configure the default gateway address.
+
+-Disable all unused switch ports.
+	S(config)# interface range F0/2-24, G0/2
+	S(config-if-range)#no shutdwown
+
+-Encrypt all plaintext passwords.
+
+-Set a strong secret password of your choosing.
+
+-Disable DNS lookup.
+
+-Set the domain name 
+
+-Create a user of your choosing with a strong encrypted password.
+
+-Generate 1024-bit RSA keys.
+
+-Configure all VTY lines for SSH access and use the local user profiles for authentication.
+
+-Set the EXEC mode timeout to 6 minutes on all VTY lines.
+
+-Save the configuration to NVRAM.
+__________________________________________________________________________________________________
+ 
